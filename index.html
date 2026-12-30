@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foxglot: learn a language, most common words first</title>
+<meta name="description" content="50 words make up about half of what is said in French films. Learn the most common words first, then add your own list. Free, with no account.">
+<meta property="og:title" content="Foxglot: learn the most common words first">
+<meta property="og:description" content="50 words make up about half of what is said in French films. Scroll to see how far 1,000 will take you.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#7b2f8f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script>if (innerHeight > 560) document.documentElement.classList.add('js') // the scene needs its full height before the first paint</script>
+<link rel="stylesheet" href="style.css">
+<noscript><style>#sheet { display: none; }</style></noscript>
+<script src="words.js" defer></script>
+<script src="demo.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="skip" href="#try">Skip to the demo</a>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="icon.svg" alt="" width="40" height="40">Foxglot</a>
+  <a class="open" href="https://fox-glot.netlify.app/">Open the app</a>
+</div></header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="pitch">
+        <h1>Learn the most common words first</h1>
+        <p class="lead">Foxglot is a free language app. Just 50 words make up about half of what is said in French films and TV. Start with French, or add your own list.</p>
+        <div class="actions"><a class="primary" href="#try">Play a lesson</a><a class="quiet" href="#climb">See how far 1,000 words go</a></div>
+      </div>
+      <svg class="pim greeter" data-mood="happy" viewBox="0 0 122 108" aria-hidden="true"><path d="M16 54 L17 6 L52 32Z M106 54 L105 6 L70 32Z" fill="#e8702a"/><path d="M24 42 L24 20 L42 33Z M98 42 L98 20 L80 33Z" fill="#4a2545"/><path d="M61 26 C93 26 109 47 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66 C13 47 29 26 61 26Z" fill="#f58a3c"/><path d="M15 66 C32 60 50 68 61 84 C72 68 90 60 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66Z" fill="#fff6ea"/><g data-for="happy comfort eat" fill="#2a1f3d"><ellipse cx="41" cy="58" rx="5.5" ry="7.5"/><ellipse cx="81" cy="58" rx="5.5" ry="7.5"/><circle cx="43" cy="55" r="2" fill="#fff"/><circle cx="83" cy="55" r="2" fill="#fff"/></g><ellipse cx="61" cy="80" rx="7" ry="5" fill="#2a1f3d"/><path data-for="happy comfort" d="M52 89 Q61 96 70 89" stroke="#2a1f3d" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+      <div class="ramp" role="group" aria-label="The ten most common French words. Press one to hear it.">
+        <button type="button" lang="fr" style="--k:1.0">être</button> <button type="button" lang="fr" style="--k:0.892">avoir</button> <button type="button" lang="fr" style="--k:0.802">je</button> <button type="button" lang="fr" style="--k:0.79">de</button> <button type="button" lang="fr" style="--k:0.743">ne</button> <button type="button" lang="fr" style="--k:0.673">pas</button> <button type="button" lang="fr" style="--k:0.648">le</button> <button type="button" lang="fr" style="--k:0.63">la</button> <button type="button" lang="fr" style="--k:0.603">tu</button> <button type="button" lang="fr" style="--k:0.58">vous</button> <span lang="fr" style="--k:0.572" aria-hidden="true">il</span> <span lang="fr" style="--k:0.565" aria-hidden="true">et</span> <span lang="fr" style="--k:0.56" aria-hidden="true">un</span> <span lang="fr" style="--k:0.549" aria-hidden="true">à</span> <span lang="fr" style="--k:0.523" aria-hidden="true">qui</span> <span lang="fr" style="--k:0.498" aria-hidden="true">aller</span> <span lang="fr" style="--k:0.496" aria-hidden="true">les</span> <span lang="fr" style="--k:0.482" aria-hidden="true">en</span> <span lang="fr" style="--k:0.471" aria-hidden="true">ça</span> <span lang="fr" style="--k:0.467" aria-hidden="true">faire</span> <span lang="fr" style="--k:0.463" aria-hidden="true">tout</span> <span lang="fr" style="--k:0.461" aria-hidden="true">on</span> <span lang="fr" style="--k:0.451" aria-hidden="true">que</span> <span lang="fr" style="--k:0.449" aria-hidden="true">une</span> <span lang="fr" style="--k:0.444" aria-hidden="true">ce</span> <span lang="fr" style="--k:0.419" aria-hidden="true">pour</span> <span lang="fr" style="--k:0.387" aria-hidden="true">des</span> <span lang="fr" style="--k:0.385" aria-hidden="true">dire</span> <span lang="fr" style="--k:0.374" aria-hidden="true">pouvoir</span> <span lang="fr" style="--k:0.36" aria-hidden="true">vouloir</span> <span lang="fr" style="--k:0.358" aria-hidden="true">mais</span> <span lang="fr" style="--k:0.349" aria-hidden="true">me</span> <span lang="fr" style="--k:0.344" aria-hidden="true">nous</span> <span lang="fr" style="--k:0.34" aria-hidden="true">dans</span> <span lang="fr" style="--k:0.336" aria-hidden="true">savoir</span> <span lang="fr" style="--k:0.334" aria-hidden="true">elle</span> <span lang="fr" style="--k:0.33" aria-hidden="true">du</span> <span lang="fr" style="--k:0.329" aria-hidden="true">y</span> <span lang="fr" style="--k:0.328" aria-hidden="true">bien</span> <span lang="fr" style="--k:0.328" aria-hidden="true">où</span> <span lang="fr" style="--k:0.319" aria-hidden="true">voir</span> <span lang="fr" style="--k:0.318" aria-hidden="true">plus</span>
+      </div>
+      <p class="key" role="status">This is a frequency list: people say the bigger words more often. Tap a big one to hear it.</p>
+    </div>
+  </section>
+
+  <section class="climb" id="climb" aria-labelledby="climb-title">
+    <h2 class="hidden" id="climb-title">How much French the most common words cover</h2>
+    <p class="hidden">The top 10 words cover about 23% of the words in French film and TV subtitles, the top 50 about 49%, the top 100 about 58%, the top 300 about 70% and the top 1,000 about 79%.</p>
+    <div class="screen">
+      <div class="ride"><svg class="pim rider" data-mood="happy" viewBox="0 0 122 108" aria-hidden="true"><path d="M16 54 L17 6 L52 32Z M106 54 L105 6 L70 32Z" fill="#e8702a"/>
+        <path d="M24 42 L24 20 L42 33Z M98 42 L98 20 L80 33Z" fill="#4a2545"/>
+        <path d="M61 26 C93 26 109 47 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66 C13 47 29 26 61 26Z" fill="#f58a3c"/>
+        <path d="M15 66 C32 60 50 68 61 84 C72 68 90 60 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66Z" fill="#fff6ea"/>
+        <path data-for="cheer" d="M33 60 Q41 48 49 60 M73 60 Q81 48 89 60" stroke="#2a1f3d" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <g data-for="happy comfort eat" fill="#2a1f3d"><ellipse cx="41" cy="58" rx="5.5" ry="7.5"/><ellipse cx="81" cy="58" rx="5.5" ry="7.5"/><circle cx="43" cy="55" r="2" fill="#fff"/><circle cx="83" cy="55" r="2" fill="#fff"/></g>
+        <path data-for="comfort" d="M31 47 L46 42 M91 47 L76 42" stroke="#2a1f3d" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="61" cy="80" rx="7" ry="5" fill="#2a1f3d"/>
+        <path data-for="happy comfort" d="M52 89 Q61 96 70 89" stroke="#2a1f3d" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path data-for="cheer" d="M50 88 Q61 102 72 88Z" fill="#b8324a"/>
+        <ellipse data-for="eat" class="mouth" cx="61" cy="95" rx="13" ry="8" fill="#b8324a"/>
+      </svg></div>
+      <div class="level" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="count" aria-hidden="true">
+          <p class="label">Top French words you know</p>
+          <p class="number">1,000</p>
+          <p class="word"><b lang="fr">demande</b> <span>request</span></p>
+          <p class="share">Learn this far and you know about <b>79%</b> of the words said in French films and TV.</p>
+        </div>
+        <ol class="talk" aria-label="A short conversation in French, with its translation">
+          <li><p lang="fr"><i data-r="176">Bonjour</i> ! <i data-r="9">Tu</i> <i data-r="56">viens</i> <i data-r="47">avec</i> <i data-r="33">nous</i> <i data-r="25">ce</i> <i data-r="174">soir</i> ?</p><small>Hello! Are you coming with us tonight?</small></li>
+          <li><p lang="fr"><i data-r="3">Je</i> <i data-r="5">ne</i> <i data-r="29">peux</i> <i data-r="6">pas</i>. <i data-r="3">Je</i> <i data-r="51">dois</i> <i data-r="205">travailler</i>.</p><small>I can’t. I have to work.</small></li>
+          <li><p lang="fr"><i data-r="99">Encore</i> ? <i data-r="9">Tu</i> <i data-r="205">travailles</i> <i data-r="21">tout</i> <i data-r="7">le</i> <i data-r="108">temps</i> !</p><small>Again? You work all the time!</small></li>
+          <li><p lang="fr"><i data-r="3">Je</i> <i data-r="35">sais</i>, <i data-r="31">mais</i> <i data-r="3">j’</i><i data-r="2">ai</i> <i data-r="145">besoin</i> <i data-r="4">d’</i><i data-r="188">argent</i>.</p><small>I know, but I need money.</small></li>
+          <li><p lang="fr"><i data-r="56">Viens</i> <i data-r="208">manger</i> <i data-r="14">à</i> <i data-r="8">la</i> <i data-r="170">maison</i> <i data-r="206">demain</i>, <i data-r="72">alors</i>.</p><small>Come and eat at ours tomorrow, then.</small></li>
+          <li><p lang="fr"><i data-r="91">Merci</i> ! <i data-r="3">J’</i><i data-r="391">apporte</i> <i data-r="7">le</i> <i data-r="967">pain</i> <i data-r="12">et</i> <i data-r="7">le</i> <i data-r="783">vin</i>.</p><small>Thanks! I’ll bring the bread and the wine.</small></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="try">
+   <div class="wrap">
+    <div class="pitch">
+      <h2>Now add the words you need</h2>
+      <p class="lead">Common words come first, but your life needs others too. In French, “bread” is only number 967.</p>
+      <p class="lead">Write a few words for your job, your trip or your family, in any language. Pim the fox eats your list and gives you back a lesson.</p>
+    </div>
+
+    <div class="stage" id="try">
+      <svg class="pim" data-mood="happy" viewBox="0 0 122 108" aria-hidden="true"><path d="M16 54 L17 6 L52 32Z M106 54 L105 6 L70 32Z" fill="#e8702a"/>
+        <path d="M24 42 L24 20 L42 33Z M98 42 L98 20 L80 33Z" fill="#4a2545"/>
+        <path d="M61 26 C93 26 109 47 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66 C13 47 29 26 61 26Z" fill="#f58a3c"/>
+        <path d="M15 66 C32 60 50 68 61 84 C72 68 90 60 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66Z" fill="#fff6ea"/>
+        <path data-for="cheer" d="M33 60 Q41 48 49 60 M73 60 Q81 48 89 60" stroke="#2a1f3d" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <g data-for="happy comfort eat" fill="#2a1f3d"><ellipse cx="41" cy="58" rx="5.5" ry="7.5"/><ellipse cx="81" cy="58" rx="5.5" ry="7.5"/><circle cx="43" cy="55" r="2" fill="#fff"/><circle cx="83" cy="55" r="2" fill="#fff"/></g>
+        <path data-for="comfort" d="M31 47 L46 42 M91 47 L76 42" stroke="#2a1f3d" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="61" cy="80" rx="7" ry="5" fill="#2a1f3d"/>
+        <path data-for="happy comfort" d="M52 89 Q61 96 70 89" stroke="#2a1f3d" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path data-for="cheer" d="M50 88 Q61 102 72 88Z" fill="#b8324a"/>
+        <ellipse data-for="eat" class="mouth" cx="61" cy="95" rx="13" ry="8" fill="#b8324a"/>
+      </svg>
+
+      <noscript><p class="panel">The lesson needs JavaScript, and so does the app. Turn it on and reload this page to play.</p></noscript>
+      <form class="panel" id="sheet" novalidate>
+        <h2 tabindex="-1">Choose words to play</h2>
+        <fieldset class="samples">
+          <legend>Pick an example or write your own</legend>
+          <div id="samples"></div>
+        </fieldset>
+        <label for="words">One per line: word, translation</label>
+        <textarea id="words" rows="5" spellcheck="false" autocapitalize="none" autocomplete="off" dir="auto" aria-describedby="problem"></textarea>
+        <p id="problem" class="problem" role="alert"></p>
+        <div class="row">
+          <label class="select">Language<select id="locale"></select></label>
+          <button class="primary">Play this list</button>
+        </div>
+      </form>
+
+      <div class="panel" id="lesson" hidden></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="app"><div class="wrap">
+    <div class="app-text">
+      <h2>The app keeps going where this page stops</h2>
+      <dl>
+        <div><dt>Start with French</dt><dd>The course has the 300 most common words, about 70% of what is said in French films and TV, plus 35 more for daily life. It starts with sounds, then groups words by topic.</dd></div>
+        <div><dt>Use any frequency list</dt><dd>That is a list of words, most common first. Paste it, or upload it as a CSV file, which any spreadsheet can save. Foxglot keeps your order, 10 words a lesson, up to 2,000.</dd></div>
+        <div><dt>Hear the words</dt><dd>Your device reads words aloud in the language you chose, if it has a voice for it. You can also add your own video or audio links.</dd></div>
+        <div><dt>Come back tomorrow</dt><dd>A daily goal, a streak and five hearts keep lessons short. Review brings words back on a schedule, sooner if you missed them.</dd></div>
+      </dl>
+    </div>
+    <div class="phones">
+      <img src="images/add.webp" width="780" height="1560" loading="lazy" alt="Foxglot’s Create word list screen, with the list name, two language menus and an Upload a CSV file button.">
+      <img src="images/home.webp" width="780" height="1560" loading="lazy" alt="Foxglot’s home screen, with a 50-word Spanish list chosen and a button that says Start: Words 1–10.">
+    </div>
+  </div></section>
+
+  <section class="wrap faq">
+    <h2>Before you start</h2>
+    <div>
+      <details><summary>What does it cost?</summary><p>Nothing. This is an early version, and it is free to try with no account.</p></details>
+      <details><summary>Where are my lists kept?</summary><p>In the browser you use, and nowhere else. They do not follow you to another device, and clearing your browser data deletes them. Export a backup in Settings, which you can import again later.</p></details>
+      <details><summary>Does it work on my phone?</summary><p>It is made for phones and runs in the browser. It has been tested most in Chrome. If you hear nothing, install the language in your phone’s text-to-speech settings.</p></details>
+      <details><summary>Where do the percentages come from?</summary><p>We added up how often each of the 1,000 most common French words appears in film and TV subtitles, counting every form of a word together. They are rounded. Knowing 79% of the words does not mean you will follow 79% of a film.</p></details>
+      <details><summary>Who wrote the French course?</summary><p>The words come from open frequency data. The example sentences were written with AI, and a French speaker has not checked them yet.</p></details>
+    </div>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <h2>Start with the words people say most</h2>
+      <div class="actions"><a class="primary" href="https://fox-glot.netlify.app/">Open the app</a><a class="quiet" href="https://fox-glot.netlify.app/#/list/new">Add my own list</a></div>
+      <svg class="pim sitter" data-mood="cheer" viewBox="0 0 122 108" aria-hidden="true"><path d="M16 54 L17 6 L52 32Z M106 54 L105 6 L70 32Z" fill="#e8702a"/><path d="M24 42 L24 20 L42 33Z M98 42 L98 20 L80 33Z" fill="#4a2545"/><path d="M61 26 C93 26 109 47 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66 C13 47 29 26 61 26Z" fill="#f58a3c"/><path d="M15 66 C32 60 50 68 61 84 C72 68 90 60 107 66 C105 85 82 106 61 106 C40 106 17 85 15 66Z" fill="#fff6ea"/><path data-for="cheer" d="M33 60 Q41 48 49 60 M73 60 Q81 48 89 60" stroke="#2a1f3d" stroke-width="5" stroke-linecap="round" fill="none"/><ellipse cx="61" cy="80" rx="7" ry="5" fill="#2a1f3d"/><path data-for="cheer" d="M50 88 Q61 102 72 88Z" fill="#b8324a"/></svg>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">French word data: <a href="https://www.adsonant.com/resources/french/1000-most-common-words/">Adsonant</a>, <a href="https://www.lexique.org/">Lexique 3.83</a> and <a href="https://en.wiktionary.org/">English Wiktionary</a>, adapted under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</footer>
+</body>
+</html>
