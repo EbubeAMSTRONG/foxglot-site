@@ -24,7 +24,6 @@ const icon = (d, size, stroke) => {
   return t.content.firstChild
 }
 const SPEAKER = 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5ZM15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11'
-const HEART = 'M12 21C5 15.5 2.5 12.300 2.500 8.700 2.500 5.900 4.700 4 7.200 4 9.200 4 11 5.200 12 7c1-1.800 2.800-3 4.800-3 2.500 0 4.700 1.900 4.700 4.700 0 3.600-2.500 6.800-9.500 12.300Z'
 const shuffle = (list) => {
   const a = [...list]
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] }
@@ -87,7 +86,7 @@ function read(text) {
     words.push({ word, meaning })
   })
   const meanings = new Set(words.map((w) => w.meaning.toLowerCase())).size
-  if (words.length < MIN) throw new Error(`Add ${MIN - words.length} more. Pim needs at least ${MIN} words to make a lesson.`)
+  if (words.length < MIN) throw new Error(`Add ${MIN - words.length} more. This quick demo needs ${MIN} words, but the app works with just one.`)
   if (meanings < MIN) throw new Error(`Use at least ${MIN} different translations, so there are wrong answers to choose from.`)
   return words
 }
@@ -105,7 +104,7 @@ function start(words, locale) {
   const first = shuffle(chosen).map((w, i) => ({ w, type: hears && i % 3 === 1 ? 'listen' : 'meaning' }))
   const second = shuffle(chosen).slice(0, 3).map((w, i) => ({ w, type: latin && i === 2 ? 'type' : 'word' }))
   const steps = [...first, ...second]
-  run = { words, chosen, locale, steps, at: 0, total: steps.length, right: 0, hearts: 5, missed: new Set() }
+  run = { words, chosen, locale, steps, at: 0, total: steps.length, right: 0, missed: new Set() }
 }
 
 function options(w, key) {
@@ -124,7 +123,6 @@ function show() {
   const { w, type } = run.steps[run.at]
   const hears = !!findVoice(run.locale)
   const title = { meaning: 'What does this mean?', listen: 'Which word do you hear?', word: 'Which word is it?', type: 'Type the word' }[type]
-  const hearts = el('span', { class: 'hearts', role: 'img', 'aria-label': `${run.hearts} hearts left` }, icon(HEART, 24), String(run.hearts))
   const asked = el('div', { class: 'asked' }, ...(type === 'listen' ? [speaker(w), el('button', { type: 'button', class: 'quiet', onclick: () => { if (done) return; run.steps[run.at] = { w, type: 'meaning' }; show() } }, 'Can’t listen now')] : type === 'meaning' ? [...(hears ? [speaker(w)] : []), foreign(w.word)] : [el('span', { dir: 'auto' }, w.meaning)]))
   if (type !== 'listen') asked.lastChild.id = 'asked'
   const after = el('div', { class: 'after', role: 'status' })
@@ -142,9 +140,6 @@ function show() {
     else {
       run.missed.add(w)
       run.steps.push(run.steps[run.at])
-      run.hearts = Math.max(0, run.hearts - 1)
-      hearts.lastChild.textContent = String(run.hearts)
-      hearts.setAttribute('aria-label', `${run.hearts} hearts left`)
     }
     if (type !== 'listen') say(w.word, run.locale)
     const next = el('button', { type: 'button', class: 'primary', onclick: advance }, 'Continue')
@@ -181,7 +176,7 @@ function show() {
   }
 
   pim.dataset.mood = 'happy'
-  panel.replaceChildren(el('div', { class: 'bar' }, bar, hearts), heading, asked, answer, after, el('button', { type: 'button', class: 'quiet', onclick: edit }, 'Change the list'))
+  panel.replaceChildren(el('div', { class: 'bar' }, bar), heading, asked, answer, after, el('button', { type: 'button', class: 'quiet', onclick: edit }, 'Change the list'))
   if (type === 'type') answer.firstChild.focus({ preventScroll: true })
   else heading.focus({ preventScroll: true })
   // A phone keyboard covers the lower half, and a long answer or a short screen can leave the question above the top.
@@ -214,7 +209,7 @@ function finish() {
     heading,
     el('p', {}, `You got ${first} of ${n} words right every time.${run.words.length > n ? ` This demo uses your first ${n}. The app uses them all.` : ''}`),
     el('ul', { class: 'learned' }, ...run.chosen.map((w) => el('li', {}, foreign(w.word, 'b'), el('span', { dir: 'auto' }, w.meaning)))),
-    el('p', {}, course ? 'These words are in the app’s French course, with 330 more.' : `Want to keep them? In the app, choose “Paste a list” and paste your words.${run.words.length < 10 ? ` A list there needs 10 words, so add ${10 - run.words.length} more.` : ''}`),
+    el('p', {}, course ? 'These words are in the app’s French course, with 330 more.' : `Want to keep them? In the app, choose “Paste my word list” and paste them there.`),
     el('div', { class: 'actions' },
       course ? el('a', { class: 'primary', href: APP, target: '_blank', rel: 'noopener' }, 'Open the French course') : el('a', { class: 'primary', href: `${APP}#/list/new`, target: '_blank', rel: 'noopener', onclick: async () => {
         try { await navigator.clipboard.writeText(text); copied.textContent = 'Copied.' } catch { copied.textContent = 'Copying is blocked here. Your words are still in the list on this page.' }

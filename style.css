@@ -125,8 +125,6 @@ select { min-height: 56px; padding: 0 12px; }
 .bar progress::-webkit-progress-bar { background: var(--lilac); }
 .bar progress::-webkit-progress-value { background: var(--purple); border-radius: 7px; transition: width .4s var(--out); }
 .bar progress::-moz-progress-bar { background: var(--purple); }
-.hearts { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-variant-numeric: tabular-nums; }
-.hearts svg { fill: #d93a4f; }
 .asked { overflow-wrap: anywhere; min-height: 76px; display: flex; align-items: center; gap: 16px; font-size: 2rem; font-weight: 800; line-height: 1.15; }
 .asked .quiet { font-size: 1.125rem; }
 .play { flex: none; width: 60px; height: 60px; border: 0; border-radius: 50%; background: var(--purple); color: #fff; display: grid; place-items: center; }
